@@ -17,7 +17,7 @@ Também possuo noções de Back-end com Node.js e bancos de dados SQL, o que per
   <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" />
   <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" />
   <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" />
-  <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap" title="Bootstrap" />  
   <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" />
   <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
   <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />
