@@ -11,7 +11,7 @@ Também possuo noções de Back-end com Node.js e bancos de dados SQL, o que per
 ## 🤖 Linguagens e Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,postgres,git" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,postgres,git" />
 </p>
 
 ---
@@ -21,8 +21,6 @@ Também possuo noções de Back-end com Node.js e bancos de dados SQL, o que per
 <p align="left">
   <a href="https://www.linkedin.com/in/lucas-theodoro-ribas/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:theodoro.lucas@yahoo.com.br">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+--- 
+- ✉️ E-mail: `theodoro.lucas@yahoo.com.br // theodoro.lucasum@gmail.com`
 </p>
