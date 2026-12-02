@@ -34,6 +34,6 @@ Também possuo noções de Back-end com Node.js e bancos de dados SQL, o que per
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/-theodoro.lucas@yahoo.com.br-6001D2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMSIgeT0iMTkiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LWZhbWlseT0iQXJpYWwiIGZpbGw9IndoaXRlIj5ZITwvdGV4dD48L3N2Zz4=" alt="E-mail Yahoo" />
+  <img src="https://img.shields.io/badge/-theodoro.lucas@yahoo.com.br-6001D2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwb2x5Z29uIHBvaW50cz0iMCwzIDUuNSwzIDgsOC41IDEwLjUsMyAxNiwzIDEwLjUsMTQgMTAuNSwyMSA1LjUsMjEgNS41LDE0Ii8+PHBvbHlnb24gcG9pbnRzPSIxOCwzIDIyLjUsMyAyMS41LDE0LjUgMTksMTQuNSIvPjxyZWN0IHg9IjE4LjMiIHk9IjE2LjUiIHdpZHRoPSI0IiBoZWlnaHQ9IjQuNSIvPjwvc3ZnPg==" alt="E-mail Yahoo" />
   <img src="https://img.shields.io/badge/-theodoro.lucasum@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail Gmail" />
 </p>
