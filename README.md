@@ -21,6 +21,8 @@ Também possuo noções de Back-end com Node.js e bancos de dados SQL, o que per
 <p align="left">
   <a href="https://www.linkedin.com/in/lucas-theodoro-ribas/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
---- 
-- ✉️ E-mail: `theodoro.lucas@yahoo.com.br // theodoro.lucasum@gmail.com`
+    
+---
+
+- ✉️ E-mail: theodoro.lucas@yahoo.com.br // theodoro.lucasum@gmail.com
 </p>
