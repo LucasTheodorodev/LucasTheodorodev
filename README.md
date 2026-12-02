@@ -28,15 +28,10 @@ Também possuo noções de Back-end com Node.js e bancos de dados SQL, o que per
 ## 📫 Contato
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/SEU-USUARIO" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/lucas-theodoro-ribas/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/__lucastr/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
   
-  <a href="https://www.instagram.com/__lucastr/" target="_blank">
-   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
-
 <p align="left">
   <img src="https://img.shields.io/badge/-theodoro.lucas@yahoo.com.br-6001D2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwb2x5Z29uIHBvaW50cz0iMCwzIDUuNSwzIDgsOC41IDEwLjUsMyAxNiwzIDEwLjUsMTQgMTAuNSwyMSA1LjUsMjEgNS41LDE0Ii8+PHBvbHlnb24gcG9pbnRzPSIxOCwzIDIyLjUsMyAyMS41LDE0LjUgMTksMTQuNSIvPjxyZWN0IHg9IjE4LjMiIHk9IjE2LjUiIHdpZHRoPSI0IiBoZWlnaHQ9IjQuNSIvPjwvc3ZnPg==" alt="E-mail Yahoo" />
   <img src="https://img.shields.io/badge/-theodoro.lucasum@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail Gmail" />
