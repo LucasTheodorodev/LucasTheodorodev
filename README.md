@@ -28,12 +28,12 @@ Também possuo noções de Back-end com Node.js e bancos de dados SQL, o que per
 ## 📫 Contato
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank">
+  <a href="https://www.linkedin.com/in/lucas-theodoro-ribas/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/-theodoro.lucas@yahoo.com.br-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
-  <img src="https://img.shields.io/badge/-theodoro.lucasum@gmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail" />
+  <img src="https://img.shields.io/badge/-theodoro.lucas@yahoo.com.br-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" alt="E-mail Yahoo" />
+  <img src="https://img.shields.io/badge/-theodoro.lucasum@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail Gmail" />
 </p>
