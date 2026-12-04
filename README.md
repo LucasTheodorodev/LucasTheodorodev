@@ -1,10 +1,10 @@
 # 👨🏻‍💻 Lucas Theodoro
 
-`Desenvolvedor Front-end | Web`
+`Desenvolvedor Full Stack`
 
 Formado em Análise e Desenvolvimento de Sistemas, apaixonado por criar interfaces modernas, rápidas e intuitivas que fazem diferença na experiência de quem as usa. Tem foco em desenvolvimento web com JavaScript, TypeScript, React e Next.js, sempre atento a performance, responsividade, acessibilidade e boas práticas de código.
 
-Também possuo noções de Back-end com Node.js e bancos de dados SQL, o que permite entender como os dados fluem do servidor até a tela, integrar o Front-end com APIs de forma eficiente e colaborar com mais autonomia com times de desenvolvimento.
+Também possuo conhecimentos Back-end com Node.js e bancos de dados SQL, o que permite entender como os dados fluem do servidor até a tela, integrar o Front-end com APIs de forma eficiente e colaborar com mais autonomia com times de desenvolvimento.
 
 ---
 
